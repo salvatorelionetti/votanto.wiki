@@ -3,7 +3,7 @@ Votanto is the first electronic voting system [recognizable](http://www.slidesha
 ## Description
 * [Image](https://github.com/salvatorelionetti/votanto/raw/master/doc/vym/png/Recognizable%20electronic%20system.png)
 * [Presentation](https://github.com/salvatorelionetti/votanto/raw/master/doc/vym/odp/Recognizable%20electronic%20system.opd)
-* [Other]((http://www.slideshare.net/salvatorelionetti/2-votanto)
+* [Other](http://www.slideshare.net/salvatorelionetti/2-votanto)
 
 ## Use cases
 * [composition](http://www.slideshare.net/salvatorelionetti/3-composition)
